@@ -1,0 +1,119 @@
+{
+  "generated_at_utc": "2026-12-16T00:31:01.659147+00:00",
+  "head_branch": "concordia-unified-assembly",
+  "head_sha": "f8ae95046a2c9609c785324bca23d5d906dba4d6",
+  "reconciliation_policy": "preserve-non-destructive-tags-no-remote-deletes",
+  "total_remote_branches": 12,
+  "branches": [
+    {
+      "name": "$$AutoPoET",
+      "ref": "origin/$$AutoPoET",
+      "sha": "2f3c98ccd58eba099e9af4d30c46abe8ebd04210",
+      "sha_short": "2f3c98c",
+      "committed_at": "2026-12-15 11:10:38 -0500"
+    },
+    {
+      "name": "HyperProcessor",
+      "ref": "origin/HyperProcessor",
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "sha_short": "d509c4f",
+      "committed_at": "2026-08-05 19:13:41 -0400"
+    },
+    {
+      "name": "Instruction-Sets",
+      "ref": "origin/Instruction-Sets",
+      "sha": "034d000f3b7dce51422889584524f59513d8da75",
+      "sha_short": "034d000",
+      "committed_at": "2026-09-07 07:41:19 -0400"
+    },
+    {
+      "name": "Pattern-Processor",
+      "ref": "origin/Pattern-Processor",
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "sha_short": "d509c4f",
+      "committed_at": "2026-08-05 19:13:41 -0400"
+    },
+    {
+      "name": "Phonics-Engine",
+      "ref": "origin/Phonics-Engine",
+      "sha": "2d1ba4996567d02065829adb9ff86eef68d65160",
+      "sha_short": "2d1ba49",
+      "committed_at": "2026-08-05 19:22:27 -0400"
+    },
+    {
+      "name": "QuantuMetric-2",
+      "ref": "origin/QuantuMetric-2",
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "sha_short": "d509c4f",
+      "committed_at": "2026-08-05 19:13:41 -0400"
+    },
+    {
+      "name": "QuantuMetric1",
+      "ref": "origin/QuantuMetric1",
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "sha_short": "d509c4f",
+      "committed_at": "2026-08-05 19:13:41 -0400"
+    },
+    {
+      "name": "Sim0-000",
+      "ref": "origin/Sim0-000",
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "sha_short": "d509c4f",
+      "committed_at": "2026-08-05 19:13:41 -0400"
+    },
+    {
+      "name": "ToBeBubbled",
+      "ref": "origin/ToBeBubbled",
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "sha_short": "d509c4f",
+      "committed_at": "2026-08-05 19:13:41 -0400"
+    },
+    {
+      "name": "Tools",
+      "ref": "origin/Tools",
+      "sha": "f6f95c7466ce135167626aa7aeaca289d3ff429d",
+      "sha_short": "f6f95c7",
+      "committed_at": "2026-09-16 13:15:17 -0400"
+    },
+    {
+      "name": "Transparency-Engine",
+      "ref": "origin/Transparency-Engine",
+      "sha": "ee60dd229086e07c12390b5bba4a6a717d3ee18a",
+      "sha_short": "ee60dd2",
+      "committed_at": "2026-08-06 23:10:03 -0400"
+    },
+    {
+      "name": "main",
+      "ref": "origin/main",
+      "sha": "170513f442d179c85c79ecab59dfc1d39d58c0a3",
+      "sha_short": "170513f",
+      "committed_at": "2026-11-21 19:25:00 -0500"
+    }
+  ],
+  "identical_stub_branches": {
+    "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+    "commit_prefix": "d509c4f",
+    "branches": [
+      "HyperProcessor",
+      "Pattern-Processor",
+      "QuantuMetric-2",
+      "QuantuMetric1",
+      "Sim0-000",
+      "ToBeBubbled"
+    ]
+  },
+  "identical_groups": [
+    {
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "commit_prefix": "d509c4f",
+      "branches": [
+        "HyperProcessor",
+        "Pattern-Processor",
+        "QuantuMetric-2",
+        "QuantuMetric1",
+        "Sim0-000",
+        "ToBeBubbled"
+      ]
+    }
+  ]
+}

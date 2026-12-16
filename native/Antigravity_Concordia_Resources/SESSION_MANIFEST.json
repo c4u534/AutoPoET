@@ -1,0 +1,139 @@
+{
+  "workspace_name": "Antigravity_Concordia_Resources",
+  "file_count": 33,
+  "root_sha512": "800f7713bfe860e477544975c8b740f6fb09778841341736be55afef9f92bafc5c35eff27c4a064b683971f3321195e0583204b907b37b117f471227fd63c159",
+  "files": {
+    ".agents/rules/zero-float-containment.md": {
+      "bytes": 523,
+      "sha512": "68db7a46905ec6514a8787ec5e18af4955be23b98a078db1f451f8ed63c09a9eef18ef93419f356de05146f61eb189f965c653cde365d67b5d3a63eb2651fe25"
+    },
+    ".github/workflows/zero-float-ci.yml": {
+      "bytes": 2851,
+      "sha512": "b38103d2aa63333074da2b5892cde7ca04637ad70e36c595c85cf76ca5614c37ddbf5d4d2cc074e65173e349b55b62b1a800335cb12652bee6842280366c7586"
+    },
+    "AGENT.md": {
+      "bytes": 6204,
+      "sha512": "2d853d85b9886e9932981531294f2b674dc169d577ff1c5885e78f016e36b7b3c9a3e935679d33b9603e10d0f0f56bae3d286179fa0a13008b59a39f94b93ce3"
+    },
+    "SKILL.md": {
+      "bytes": 2518,
+      "sha512": "646df3bea045a20e178238b660a8da72b6c7ac8df418716d2e1225409c9aaf3fdc185eab6e4dda6bfb4855eb97c278066c5da8b85894a2415d129f22c465791c"
+    },
+    "c_core/concordia_core.c": {
+      "bytes": 3795,
+      "sha512": "75c375728194b347d3add1c09d03783a496a6ef4104c2ba64bc78d9aa51657352156273198f67d2a201a21decc505f8a22350949779abafdab818a2dd929557d"
+    },
+    "c_core/concordia_core.h": {
+      "bytes": 1489,
+      "sha512": "e4fe3456c0cd30daee3f77ea2e1f5cef25e519db56978105425a811022244d1fa25c2bd32bd8100b9ae319edf402907cf9be5ddd3401df31ea15c504188511b1"
+    },
+    "c_core/fuzz_secded_lattice.c": {
+      "bytes": 4861,
+      "sha512": "a6b62128b9b2a3036d136dd4e66b047894bc1ab940bed2b98332dad69ea8ea0a9e9f47e20355db8e76609b4d75e9d63cd53a3b0e2621e68fc45fc97a1dac7121"
+    },
+    "c_core/verify_main.c": {
+      "bytes": 1625,
+      "sha512": "5a6b7c172fbb3ee81d96a5513c56a101c976ddca4c9450ac2e8d8439d5a72760dad1bdc9faf8cddbe090f6771e51a9a7fe2e63eec6502e4aa9e7f662fda37c91"
+    },
+    "cython_ext/concordia_cy.pyx": {
+      "bytes": 2229,
+      "sha512": "4caf99755a7010c2b081173086220f2d4936d6198544112b12888d2bed534331fcd38bedc7bee22d25c519df751303f76096cdec8497fd4b3b2b62106f0d0b60"
+    },
+    "cython_ext/setup.py": {
+      "bytes": 545,
+      "sha512": "44c6462275a2ad6dbb370c14be9d1e9815ba84479ea7e592336e9d8a43d93da0b9a9c325ce65fe0986d6c2f9782fe2b524604bdcdf1bbf81c55f3e68fb3e47cf"
+    },
+    "docker/Dockerfile": {
+      "bytes": 1448,
+      "sha512": "97ddb0fb507187518538accd3dd0c1002bf4d51454e15baf0a3b8f1a06c970b3159ea2c031850e45fc8bd2f2bf65180c972f5ee1016e189c095dfce0615e5da4"
+    },
+    "docs/SESSION_DATA_FLOW_MAP.md": {
+      "bytes": 4075,
+      "sha512": "bbc4df8c0c00b05b714251c357a6521c1caf431a1c556bbf47832208d7828457bfb71ca5abd28f3ebecd2025949e97e839e99ecf253c42751dfbcf788adcd279"
+    },
+    "java_kernel/ConcordiaOuterKernel.java": {
+      "bytes": 1433,
+      "sha512": "054a97bca4e244bac85777817245fcbd1a6a8ad487ca4dd4b83282bd49aa867d78eadc7db2e5de0b2e6e4a53f4f0c8c8d19a125ad25f29739cfcc827a233c8f1"
+    },
+    "python_verifiers/01_lattice_369_symplectic.py": {
+      "bytes": 1092,
+      "sha512": "0ece5ca510646b528a3529ee852c044fe40ece265935e381ff1a54993a7fe598d5a5bb7fd90f3dc2b5e8d0e396ae5f2dbb60ad505e6c371fc6a445bf84187351"
+    },
+    "python_verifiers/02_secded_vmm_mmap_sqlite.py": {
+      "bytes": 1258,
+      "sha512": "1a8946bf8abae7673e43e3ec18cbf564ae3c4cd0010bc9f5e1a1c1ff768f7da7bc5efd6f79ac187dc3f154ca7dec9cb9cfb909615a374f736b29dc44993f13d6"
+    },
+    "python_verifiers/03_neutral81_glyphs_renorm.py": {
+      "bytes": 656,
+      "sha512": "77b7a16b21f979cdf2f0e8bbedd45e6db7cc242ded92ad722eda2ffc5b3c4aeefdd1a75838663f66f390354772358c6b13a5952525c6168e4bcb120129c67a0d"
+    },
+    "python_verifiers/04_qubits_atomic_nico.py": {
+      "bytes": 545,
+      "sha512": "9b098063775c0afc1e4c1002d9c9b5b4fd8b6af4026f31e4d6894e80761f8c71dbd2ff262c321e1750cf20970f3242b0af9da38328dc9a36e05b7216d4770df2"
+    },
+    "python_verifiers/05_entropy_3body_observers_optics.py": {
+      "bytes": 974,
+      "sha512": "f5875ee44aa9eae6315c03607188b5dc93e05d6e8d85cffc00849f692ace70c3e46da0499e0ca034c1bbd5e85a91d085cd6aaa342a54638d0afdb0cb41183469"
+    },
+    "rust_core/Cargo.lock": {
+      "bytes": 3408,
+      "sha512": "3fd98c43d024f145534cb9673a02014ee0c6ac13778dacf8db91f69240717b5cf5ab993d0019d983357af914182f9061a314e8eaffd193d1066b1281ca555a89"
+    },
+    "rust_core/Cargo.toml": {
+      "bytes": 248,
+      "sha512": "03c894656c86d18bbe49d091dd89f2d4d2b90893c4baca774344b322e8fa47359e23ab5fca63dbb0073af33dc528f95d441fe318985dde928855001ae1637da5"
+    },
+    "rust_core/build.rs": {
+      "bytes": 795,
+      "sha512": "66d9b63fde4c6abcb12dc5dbdf75668e60b5d25f7bb20f52b4fe3faf345f71f23116cf69ff9438bd8f6745b9abd5eaf5c3c738718a2436c866c258fc23baebf7"
+    },
+    "rust_core/src/atomic_lock.rs": {
+      "bytes": 6418,
+      "sha512": "b9cfb67f75d21fdcc16b7a1b47089cd12f710746e1e62549711aaaecf84a1af88bd577d3811fea9577bcb692b749abeef6e51b3de3d03bc40d3e96342ae6bc91"
+    },
+    "rust_core/src/lib.rs": {
+      "bytes": 13620,
+      "sha512": "9c205c51380a6ac67b50721a20437efdebd97d3992325f12d408158f326ca7b5c636937bb90683b62f91b498870f843f6bbef0049100a4ef718b6ae3f512ba61"
+    },
+    "rust_core/tests/atomic_tests.rs": {
+      "bytes": 2785,
+      "sha512": "f68d162caefdcbef23d4c9730f8864e3502a20a840e20d5f98fc48bbe05e9f967c7834e12e17f59efa461517609a2f609085a7bda082de247d0c49abd2e30a70"
+    },
+    "rust_core/tests/hardening_tests.rs": {
+      "bytes": 1211,
+      "sha512": "51cd75a8add129614fcd92bf3acf96e4da1e23b1dee3c0d164ec3dc7bbe4d916a4984fe7a8fca31da1e51aced9d881240b9170dc318fcb579734ca7d82350d0e"
+    },
+    "rust_core/tests/overflow_tests.rs": {
+      "bytes": 1886,
+      "sha512": "c71df2c0e4d99a8834d3b329a967e3c8c72889d7cee86ad3e0aa3be0d21dc69661cdb3d62f4601d5a74acc5c9c5e76ac6ba6814c736390e88c32287040989804"
+    },
+    "scripts/alphaevolve_zero_float_evaluator.py": {
+      "bytes": 27673,
+      "sha512": "27b4c8b1cb63341cf26c61eec720d5f776fa0e2260f81550886521dd8ab1018b256aabce9c1074c3d46b6db0959c65cb1e9adbfc8d37e8ad78821a381d3b6d97"
+    },
+    "scripts/env-setup.sh": {
+      "bytes": 556,
+      "sha512": "48885263d89ecdbfb7c0a614073fc7f6958d17b09b56a3fb3bbdbb8990ae816765b0a327528924235b512fee72daf5d388335b71079eea2ccccf8583a78fb12c"
+    },
+    "scripts/reseal_manifest.py": {
+      "bytes": 1942,
+      "sha512": "2771034137bfe3c0e01b532173baeb99dcfec9858cb2533005461db2c598c6546c06861631c2a5154ea3077835a3d1788a7439e955df916ee412fe66349405b7"
+    },
+    "scripts/verify_no_fpu_arm64.sh": {
+      "bytes": 598,
+      "sha512": "c6cc91ee90221f0e146ce2148eabaea04180d56e50992dae4a8416a46791d18eff0733c626656289a8f3094ffd10c0d7752dbb7db8d3d4eeb93ab9903681c00b"
+    },
+    "scripts/verify_no_fpu_x86.sh": {
+      "bytes": 677,
+      "sha512": "6d18203daba47364232b05f5ae0c6b4b24d1b96fc6ab862d53febc8a51ab9f795e072b9fe5d8e87d7585ece3224c031ab22d4350184b70769e0955e80515469d"
+    },
+    "workbench/concordia_api.py": {
+      "bytes": 600,
+      "sha512": "56d83f2aa6579c5af3128a67f0ecdddb02c4c26532900ac2ece562cba5dcef6540de8385e15edae826bdb93e6bdc7e8db769ab30584443d0f5c6f629f8d2af37"
+    },
+    "workbench/concordia_workbench.html": {
+      "bytes": 560,
+      "sha512": "e509f657978eda5cc529d1bfd2008886c6146f9df1503c67995793007e8aa45afd0f6a9512d2b7e0ad1446ffa19bd2222aa1796014e0fbda9f27b73b46283f33"
+    }
+  }
+}

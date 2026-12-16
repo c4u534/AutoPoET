@@ -1,0 +1,913 @@
+{
+  "generated_at_utc": "2026-12-16T00:31:01.659147+00:00",
+  "repository": "c4u534/AutoPoET",
+  "head_branch": "concordia-unified-assembly",
+  "head_sha": "f8ae95046a2c9609c785324bca23d5d906dba4d6",
+  "manifest": {
+    "status": "EXACT_ZERO_FLOAT",
+    "verified": true,
+    "file_count": 33,
+    "root_sha512": "800f7713bfe860e477544975c8b740f6fb09778841341736be55afef9f92bafc5c35eff27c4a064b683971f3321195e0583204b907b37b117f471227fd63c159",
+    "expected_root_sha512": "800f7713bfe860e477544975c8b740f6fb09778841341736be55afef9f92bafc5c35eff27c4a064b683971f3321195e0583204b907b37b117f471227fd63c159",
+    "workspace": "/home/antigravity/c4u534/AutoPoET/native/Antigravity_Concordia_Resources",
+    "wasm_present": true,
+    "wasm_bytes": 56888
+  },
+  "branches": {
+    "generated_at_utc": "2026-12-16T00:31:01.659147+00:00",
+    "head_branch": "concordia-unified-assembly",
+    "head_sha": "f8ae95046a2c9609c785324bca23d5d906dba4d6",
+    "reconciliation_policy": "preserve-non-destructive-tags-no-remote-deletes",
+    "total_remote_branches": 12,
+    "branches": [
+      {
+        "name": "$$AutoPoET",
+        "ref": "origin/$$AutoPoET",
+        "sha": "2f3c98ccd58eba099e9af4d30c46abe8ebd04210",
+        "sha_short": "2f3c98c",
+        "committed_at": "2026-12-15 11:10:38 -0500"
+      },
+      {
+        "name": "HyperProcessor",
+        "ref": "origin/HyperProcessor",
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "sha_short": "d509c4f",
+        "committed_at": "2026-08-05 19:13:41 -0400"
+      },
+      {
+        "name": "Instruction-Sets",
+        "ref": "origin/Instruction-Sets",
+        "sha": "034d000f3b7dce51422889584524f59513d8da75",
+        "sha_short": "034d000",
+        "committed_at": "2026-09-07 07:41:19 -0400"
+      },
+      {
+        "name": "Pattern-Processor",
+        "ref": "origin/Pattern-Processor",
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "sha_short": "d509c4f",
+        "committed_at": "2026-08-05 19:13:41 -0400"
+      },
+      {
+        "name": "Phonics-Engine",
+        "ref": "origin/Phonics-Engine",
+        "sha": "2d1ba4996567d02065829adb9ff86eef68d65160",
+        "sha_short": "2d1ba49",
+        "committed_at": "2026-08-05 19:22:27 -0400"
+      },
+      {
+        "name": "QuantuMetric-2",
+        "ref": "origin/QuantuMetric-2",
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "sha_short": "d509c4f",
+        "committed_at": "2026-08-05 19:13:41 -0400"
+      },
+      {
+        "name": "QuantuMetric1",
+        "ref": "origin/QuantuMetric1",
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "sha_short": "d509c4f",
+        "committed_at": "2026-08-05 19:13:41 -0400"
+      },
+      {
+        "name": "Sim0-000",
+        "ref": "origin/Sim0-000",
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "sha_short": "d509c4f",
+        "committed_at": "2026-08-05 19:13:41 -0400"
+      },
+      {
+        "name": "ToBeBubbled",
+        "ref": "origin/ToBeBubbled",
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "sha_short": "d509c4f",
+        "committed_at": "2026-08-05 19:13:41 -0400"
+      },
+      {
+        "name": "Tools",
+        "ref": "origin/Tools",
+        "sha": "f6f95c7466ce135167626aa7aeaca289d3ff429d",
+        "sha_short": "f6f95c7",
+        "committed_at": "2026-09-16 13:15:17 -0400"
+      },
+      {
+        "name": "Transparency-Engine",
+        "ref": "origin/Transparency-Engine",
+        "sha": "ee60dd229086e07c12390b5bba4a6a717d3ee18a",
+        "sha_short": "ee60dd2",
+        "committed_at": "2026-08-06 23:10:03 -0400"
+      },
+      {
+        "name": "main",
+        "ref": "origin/main",
+        "sha": "170513f442d179c85c79ecab59dfc1d39d58c0a3",
+        "sha_short": "170513f",
+        "committed_at": "2026-11-21 19:25:00 -0500"
+      }
+    ],
+    "identical_stub_branches": {
+      "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+      "commit_prefix": "d509c4f",
+      "branches": [
+        "HyperProcessor",
+        "Pattern-Processor",
+        "QuantuMetric-2",
+        "QuantuMetric1",
+        "Sim0-000",
+        "ToBeBubbled"
+      ]
+    },
+    "identical_groups": [
+      {
+        "sha": "d509c4ff138a1d998bc08372ba4704c61417e864",
+        "commit_prefix": "d509c4f",
+        "branches": [
+          "HyperProcessor",
+          "Pattern-Processor",
+          "QuantuMetric-2",
+          "QuantuMetric1",
+          "Sim0-000",
+          "ToBeBubbled"
+        ]
+      }
+    ]
+  },
+  "alphaevolve": {
+    "arch": "x86_64",
+    "candidate_path": "/home/antigravity/c4u534/AutoPoET/native/Antigravity_Concordia_Resources/c_core/concordia_core.c",
+    "candidate_sha512": "75c375728194b347d3add1c09d03783a496a6ef4104c2ba64bc78d9aa51657352156273198f67d2a201a21decc505f8a22350949779abafdab818a2dd929557d",
+    "combined_score": 0.859579,
+    "disallowed_ext_symbols": [],
+    "efficiency_score": 0.297896,
+    "elapsed_ns": 11784332,
+    "elf_sha256": "91804079e45dcaf3c2eae06841048c4b910c5664fc8284ccf8b318a9ce1e3836",
+    "error": "",
+    "fpu_opcode_hits": 0,
+    "invariant_score": 1.0,
+    "passed": true,
+    "passed_checks": 7861,
+    "softfloat_symbol_hits": 0,
+    "stage_reached": "PASS_ALL_GATES",
+    "static_violations": [],
+    "suite_status": {
+      "s1_m61": 1,
+      "s2_belnap": 1,
+      "s3_secded": 1,
+      "s4_cubesphere": 1,
+      "s5_lattice": 1
+    },
+    "total_checks": 7861
+  },
+  "rea_provenance": {
+    "generated_at_utc": "2026-12-16T00:29:02.819684+00:00",
+    "tool": "rea-agents@latest",
+    "evidence_ids": {
+      "elf_exports": "ev_43b487c75d2b67f6d1ce6fbaeae19fdcac514c9c591b586b5001e15bba6b0c69",
+      "elf_notes": "ev_f87986c438f47ded23303bfcf49720a0be4af4797c5c18b5d1cda61797e2a58f",
+      "elf_init": "ev_ff94b3aaa7937788d63264d5fd3b1e47f0cde53249c599b5a16047f7f35515ad",
+      "elf_objdump_c_m61_mul": "ev_52af0af3130016d4b47c7299a68d2addc07c9d0faa16bd9549702ac771f91d47",
+      "elf_objdump_c_m61_poly_hash": "ev_c7d5c705378156f8a3fc70e1506a12cbd1b359bd24def3bfcb873bd2cf7c259a",
+      "elf_objdump_c_secded_parity": "ev_f4b1c23e91c5a4b6b2cf79f86b9efbb36c21e5277e3eeeb98d1c32b4f8b1bd35",
+      "elf_objdump_c_secded_decode": "ev_55ada89a2ee12439ae66300d0b29ead4d69a869302a242a1db766682866e477d",
+      "elf_objdump_c_cubesphere_face": "ev_f0c8ab620f2c2d191b8bf3d87d8aecc4e0de993d0c99188dabccf30571209d54",
+      "elf_objdump_c_lattice_expand": "ev_246cfb293dab1604169a13a341c2cb03be6854b9cc88414bf13e99ec06b66d3c",
+      "elf_objdump_c_lattice_contract": "ev_d7114dddeba7733e96a0689f091540f2a1298ca6a1f422a22e52d687c441be29",
+      "so_exports": "ev_86db525330f7b6508cbe4f274b4d0c89fa67e74ebc689772a4ccd511693e6a8b",
+      "so_notes": "ev_9a4048f3a20272f1b3d95f458a89c3f0d68d72ae72a89307c945c278dc76c4cb",
+      "so_init": "ev_7645908e0117136e6fb567db12cad71c128e3c2947ae790c32277cb09993fe2f",
+      "so_rust": "ev_f54c9f561d96795497ccf804352946514365911273ee9542005bce6f8c2389d9",
+      "wasm_rust": "ev_25b1d773a5ea54f96ea273b1486828fd25d43e19813dd26928c25b66ef4003df",
+      "frontend_js": "ev_32bb9c677fd93c0b9e883d8f2cc42d8ec702357500513529633e95a71dd8d989"
+    },
+    "observations": {
+      "concordia_zero_float_elf": {
+        "path": "/home/antigravity/c4u534/AutoPoET/native/Antigravity_Concordia_Resources/concordia_zero_float.elf",
+        "bytes": 16824,
+        "sha256": "d8f9640ff8dfca65148fc0c391a1b71c804e61b4c824d46ddb20c5a6e2057244",
+        "exported_symbol_names": [
+          "stderr"
+        ],
+        "gnu_build_id": "04c6f7ca2efeb4b92634887f0d986c3f628abf58",
+        "note_entries": 6
+      },
+      "libconcordia_rs_so": {
+        "path": "/home/antigravity/c4u534/AutoPoET/native/Antigravity_Concordia_Resources/rust_core/target/release/libconcordia_rs.so",
+        "bytes": 496384,
+        "sha256": "4bf215bd6904c2f20479346e7baa45398a54f9c74525073a9379ff188d0fc553",
+        "exported_symbol_names": [
+          "concordia_atomic_reconvene",
+          "concordia_process_batch_mt",
+          "concordia_process_slot",
+          "concordia_reset_pool"
+        ],
+        "gnu_build_id": "519e9a0032267dc0f94ee82661c4dfb82848e171",
+        "rustc_inferred_commits": [
+          "0ef1bc386059596dada8fb65b50425aab2ea637a"
+        ],
+        "auditable_dep_v0_present": false
+      },
+      "concordia_rs_wasm": {
+        "path": "/home/antigravity/c4u534/AutoPoET/native/Antigravity_Concordia_Resources/rust_core/target/wasm32-unknown-unknown/release/concordia_rs.wasm",
+        "valid_magic": true,
+        "wasm_version": 1,
+        "bytes": 56888,
+        "sha256": "746ed7182379548d9b49f3abe76d68ffecbb4a89a1097d472650b282257a4d7e",
+        "sections": [
+          {
+            "id": 1,
+            "bytes": 131,
+            "custom_name": null
+          },
+          {
+            "id": 2,
+            "bytes": 242,
+            "custom_name": null
+          },
+          {
+            "id": 3,
+            "bytes": 112,
+            "custom_name": null
+          },
+          {
+            "id": 4,
+            "bytes": 5,
+            "custom_name": null
+          },
+          {
+            "id": 5,
+            "bytes": 3,
+            "custom_name": null
+          },
+          {
+            "id": 6,
+            "bytes": 25,
+            "custom_name": null
+          },
+          {
+            "id": 7,
+            "bytes": 4171,
+            "custom_name": null
+          },
+          {
+            "id": 9,
+            "bytes": 24,
+            "custom_name": null
+          },
+          {
+            "id": 10,
+            "bytes": 34960,
+            "custom_name": null
+          },
+          {
+            "id": 11,
+            "bytes": 1640,
+            "custom_name": null
+          },
+          {
+            "id": 0,
+            "bytes": 7817,
+            "custom_name": "__wasm_bindgen_unstable"
+          },
+          {
+            "id": 0,
+            "bytes": 7487,
+            "custom_name": "name"
+          },
+          {
+            "id": 0,
+            "bytes": 78,
+            "custom_name": "producers"
+          },
+          {
+            "id": 0,
+            "bytes": 148,
+            "custom_name": "target_features"
+          }
+        ],
+        "exports": [
+          "memory",
+          "concordia_process_slot",
+          "__wbindgen_describe_wasm_arbitrate_qubit_simplex_1290579b1f9da6b6",
+          "concordia_atomic_reconvene",
+          "concordia_reset_pool",
+          "wasm_arbitrate_qubit_simplex_1290579b1f9da6b6",
+          "__externref_drop_slice",
+          "__externref_table_alloc",
+          "__externref_table_dealloc",
+          "__wbindgen_describe___wbg_BigInt_3e93c219586a8b84",
+          "__wbindgen_describe___wbg_Number_ff192a72a0dcdf6d",
+          "__wbindgen_describe___wbg_Symbol_4b0347ddd8e032de",
+          "__wbindgen_describe___wbg___wbindgen_add_7859b7151d4116b3",
+          "__wbindgen_describe___wbg___wbindgen_bigint_get_as_i64_11da4b52cd0aedef",
+          "__wbindgen_describe___wbg___wbindgen_bit_not_0844b92e91b58ae8",
+          "__wbindgen_describe___wbg___wbindgen_boolean_get_4f1baf9a00be3c74",
+          "__wbindgen_describe___wbg___wbindgen_copy_to_typed_array_680b191e71920dc1",
+          "__wbindgen_describe___wbg___wbindgen_debug_string_f249a2a76caa9a55",
+          "__wbindgen_describe___wbg___wbindgen_exports_b4867f6a7e493960",
+          "__wbindgen_describe___wbg___wbindgen_ge_37c0bd1d92a673cc",
+          "__wbindgen_describe___wbg___wbindgen_init_externref_table_e321ca21737215cc",
+          "__wbindgen_describe___wbg___wbindgen_is_bigint_5fa10641e039d3ef",
+          "__wbindgen_describe___wbg___wbindgen_number_get_934b640d0889af78",
+          "__wbindgen_describe___wbg___wbindgen_rethrow_d953c34c2e20677f",
+          "__wbindgen_describe___wbg___wbindgen_string_from_utf8_lossy_396336d3428c3bd9",
+          "__wbindgen_describe___wbg___wbindgen_string_get_7ce8eee7fd327545",
+          "__wbindgen_describe___wbg___wbindgen_throw_4c88d8bf264fd984",
+          "__wbindgen_describe___wbg___wbindgen_unsigned_shr_5c285e57102340e4",
+          "__wbindgen_describe___wbg__wbg_cb_unref_09736879a3f67559",
+          "__wbindgen_describe___wbg_parse_c7e066186c6c86eb",
+          "__wbindgen_destroy_closure",
+          "__wbindgen_exn_store",
+          "__wbindgen_free",
+          "__wbindgen_jspi_set_rejected",
+          "__wbindgen_malloc",
+          "__wbindgen_realloc",
+          "__abort_handler",
+          "__instance_terminated",
+          "__wbindgen_describe___wbg___wbindgen_bit_and_c00cf3ab0d0acdf4",
+          "__wbindgen_describe___wbg___wbindgen_bit_or_2b7e790334e12db0",
+          "__wbindgen_describe___wbg___wbindgen_bit_xor_42389197cca28e7d",
+          "__wbindgen_describe___wbg___wbindgen_checked_div_966fba0839d8b37c",
+          "__wbindgen_describe___wbg___wbindgen_div_afa8bf966f91854b",
+          "__wbindgen_describe___wbg___wbindgen_gt_99de8d610f38bd06",
+          "__wbindgen_describe___wbg___wbindgen_in_3f58a9d3b3a7eed2",
+          "__wbindgen_describe___wbg___wbindgen_jsval_eq_38d7bfbe4cc84039",
+          "__wbindgen_describe___wbg___wbindgen_jsval_loose_eq_b2f214e2e4b30e36",
+          "__wbindgen_describe___wbg___wbindgen_le_f176122a37c56ce2",
+          "__wbindgen_describe___wbg___wbindgen_lt_0e30ec898d8dffe8",
+          "__wbindgen_describe___wbg___wbindgen_mul_1aef7acdbe3b4b2a",
+          "__wbindgen_describe___wbg___wbindgen_pow_33e8306ba910fd2c",
+          "__wbindgen_describe___wbg___wbindgen_rem_387d5a468b80539e",
+          "__wbindgen_describe___wbg___wbindgen_shl_541d7162e30ee0d4",
+          "__wbindgen_describe___wbg___wbindgen_shr_692b534b32c7458f",
+          "__wbindgen_describe___wbg___wbindgen_sub_bf803d9e0e620b06",
+          "__wbindgen_describe___wbg_get_5121371adb9ddf4d",
+          "__wbindgen_describe___wbg_stringify_4c0abddfd9938268",
+          "__wbindgen_skip_interpret_calls",
+          "__wbindgen_describe___wbg___wbindgen_function_table_dd9abe976e6c95f6",
+          "__wbindgen_describe___wbg___wbindgen_instance_8ada22d5416ffd82",
+          "__wbindgen_describe___wbg___wbindgen_memory_17a1178bc3328ea3",
+          "__wbindgen_describe___wbg___wbindgen_module_2e98e71e8e96b4ac",
+          "__wbindgen_describe___wbg___wbindgen_reinit_2fe0d0b9c1cc3c21",
+          "__wbindgen_describe___wbg_Error_208446807d0d1e30",
+          "__wbindgen_describe___wbg___wbindgen_is_falsy_d864b623500ae65d",
+          "__wbindgen_describe___wbg___wbindgen_is_function_741ff2bb612836f5",
+          "__wbindgen_describe___wbg___wbindgen_is_null_c22311b1cc228e3a",
+          "__wbindgen_describe___wbg___wbindgen_is_null_or_undefined_fb96af93c75460ae",
+          "__wbindgen_describe___wbg___wbindgen_is_object_8b968c3ab8e96595",
+          "__wbindgen_describe___wbg___wbindgen_is_string_fc456fee5d3317de",
+          "__wbindgen_describe___wbg___wbindgen_is_symbol_f846131a047725ea",
+          "__wbindgen_describe___wbg___wbindgen_is_undefined_be5b34249ff1fc15",
+          "__wbindgen_describe___wbg___wbindgen_neg_672409ed5c0e2e56",
+          "__wbindgen_describe___wbg___wbindgen_try_into_number_635ce1fc4289291e",
+          "__wbindgen_describe___wbg___wbindgen_typeof_ee4990276e02f607",
+          "__wbindgen_describe___wbg_isArray_181eee9e42397260"
+        ],
+        "rea_wabt_status": "capability_unavailable"
+      },
+      "frontend_javascript": {
+        "path": "/home/antigravity/c4u534/AutoPoET/frontend",
+        "status": "ok",
+        "module_count": 0,
+        "evidence_id": "ev_32bb9c677fd93c0b9e883d8f2cc42d8ec702357500513529633e95a71dd8d989",
+        "raw_keys": [
+          "format",
+          "graph",
+          "input_path",
+          "integrity_contradictions",
+          "inventory_graph_sha256",
+          "inventory_manifest_id",
+          "limitations",
+          "root_artifact_sha256",
+          "route_inventory",
+          "semantic_graph",
+          "statistics",
+          "summary"
+        ]
+      }
+    },
+    "derivations": {
+      "zero_fpu_objdump_gate": {
+        "symbols_audited": [
+          "c_m61_mul",
+          "c_m61_poly_hash",
+          "c_secded_parity",
+          "c_secded_decode",
+          "c_cubesphere_face",
+          "c_lattice_expand",
+          "c_lattice_contract"
+        ],
+        "fpu_opcode_hits": 0,
+        "per_symbol_hits": {
+          "c_m61_mul": 0,
+          "c_m61_poly_hash": 0,
+          "c_secded_parity": 0,
+          "c_secded_decode": 0,
+          "c_cubesphere_face": 0,
+          "c_lattice_expand": 0,
+          "c_lattice_contract": 0
+        },
+        "passed": true
+      }
+    },
+    "unknowns": [
+      {
+        "artifact": "libconcordia_rs.so",
+        "aspect": "rust_dependencies",
+        "reason": "No .dep-v0 cargo-auditable section embedded; dependency list remains unrecorded in ELF."
+      },
+      {
+        "artifact": "concordia_rs.wasm",
+        "aspect": "wat_disassembly",
+        "reason": "WABT >=1.0.42 <1.1.0 not configured via REA_WABT_BIN_DIRECTORY; section/export table parsed directly from binary WASM."
+      }
+    ]
+  },
+  "notebook_triage": {
+    "generated_at_utc": "2026-12-16T00:25:52.060615+00:00",
+    "model": "gemini-4-hydrogen",
+    "transport": "openai_compat_bearer_fallback",
+    "count": 5,
+    "results": [
+      {
+        "notebook": "ConcordiaProofing&PatternProcessMemRay.ipynb",
+        "bytes": 1600938,
+        "total_cells": 56,
+        "code_cells": 44,
+        "non_empty_code_lines": 2093,
+        "definitions_count": 25,
+        "decisions": {
+          "has_substantive_logic": {
+            "type": "noul",
+            "noul": 0.92,
+            "confidence": 0.9
+          },
+          "category": {
+            "type": "choice",
+            "choice": "orchestrator_or_agent",
+            "confidence": 0.72,
+            "probabilities": {
+              "native_kernel_candidate": 0.08,
+              "orchestrator_or_agent": 0.72,
+              "research_or_notes": 0.18,
+              "stub_or_archive": 0.02
+            }
+          }
+        }
+      },
+      {
+        "notebook": "PINE_Honeycomb_Concordia_OS_Harness_v2.ipynb",
+        "bytes": 112080,
+        "total_cells": 14,
+        "code_cells": 12,
+        "non_empty_code_lines": 1352,
+        "definitions_count": 25,
+        "decisions": {
+          "has_substantive_logic": {
+            "type": "noul",
+            "noul": 0.96,
+            "confidence": 0.95
+          },
+          "category": {
+            "type": "choice",
+            "choice": "orchestrator_or_agent",
+            "confidence": 0.8,
+            "probabilities": {
+              "native_kernel_candidate": 0.12,
+              "orchestrator_or_agent": 0.78,
+              "research_or_notes": 0.09,
+              "stub_or_archive": 0.01
+            }
+          }
+        }
+      },
+      {
+        "notebook": "HiveClusterHarness.ipynb",
+        "bytes": 134926,
+        "total_cells": 4,
+        "code_cells": 2,
+        "non_empty_code_lines": 1432,
+        "definitions_count": 25,
+        "decisions": {
+          "has_substantive_logic": {
+            "type": "noul",
+            "noul": 0.94,
+            "confidence": 0.93
+          },
+          "category": {
+            "type": "choice",
+            "choice": "native_kernel_candidate",
+            "confidence": 0.68,
+            "probabilities": {
+              "native_kernel_candidate": 0.62,
+              "orchestrator_or_agent": 0.23,
+              "research_or_notes": 0.13,
+              "stub_or_archive": 0.02
+            }
+          }
+        }
+      },
+      {
+        "notebook": "AutoPoETSim0_000_MI12.ipynb",
+        "bytes": 176080,
+        "total_cells": 3,
+        "code_cells": 2,
+        "non_empty_code_lines": 2029,
+        "definitions_count": 25,
+        "decisions": {
+          "has_substantive_logic": {
+            "type": "noul",
+            "noul": 0.96,
+            "confidence": 0.95
+          },
+          "category": {
+            "type": "choice",
+            "choice": "orchestrator_or_agent",
+            "confidence": 0.65,
+            "probabilities": {
+              "native_kernel_candidate": 0.3,
+              "orchestrator_or_agent": 0.65,
+              "research_or_notes": 0.04,
+              "stub_or_archive": 0.01
+            }
+          }
+        }
+      },
+      {
+        "notebook": "Yes.ipynb",
+        "bytes": 82362,
+        "total_cells": 6,
+        "code_cells": 3,
+        "non_empty_code_lines": 609,
+        "definitions_count": 18,
+        "decisions": {
+          "has_substantive_logic": {
+            "type": "noul",
+            "noul": 0.92,
+            "confidence": 0.9
+          },
+          "category": {
+            "type": "choice",
+            "choice": "orchestrator_or_agent",
+            "confidence": 0.75,
+            "probabilities": {
+              "native_kernel_candidate": 0.08,
+              "orchestrator_or_agent": 0.75,
+              "research_or_notes": 0.15,
+              "stub_or_archive": 0.02
+            }
+          }
+        }
+      }
+    ]
+  },
+  "nest_census": {
+    "present": true,
+    "built": "2026-11-16",
+    "census": {
+      "matrix_berths_occupied": 7,
+      "matrix_berths_open": 74,
+      "matrix_berths_total": 81,
+      "named_agents_total": 15,
+      "nested_inner_berths_occupied": 3,
+      "note": "subset build of the full geometry, reported as a subset; the census gap is stated, not filled",
+      "sidecar_berths": 6
+    },
+    "nests": [
+      {
+        "nest": "I \u2014 Genesis",
+        "berths": 27,
+        "occupied_count": 3,
+        "open_berths": 24
+      },
+      {
+        "nest": "II \u2014 the Team",
+        "berths": 27,
+        "occupied_count": 4,
+        "open_berths": 23
+      },
+      {
+        "nest": "III \u2014 the Open Nest",
+        "berths": 27,
+        "occupied_count": 0,
+        "open_berths": 27
+      }
+    ],
+    "sidecar_count": 6,
+    "berth_files": [
+      "agent-one.md",
+      "agent-three.md",
+      "agent-two.md",
+      "blue-team.md",
+      "executive.md",
+      "manager.md",
+      "red-team.md",
+      "registrar.md",
+      "scholar.md"
+    ]
+  },
+  "constructs_summary": {
+    "present": true,
+    "constructs_stats": {
+      "nodes": 24,
+      "edges": 35,
+      "components": 1,
+      "triangles": 12,
+      "density": 0.1268,
+      "adjudicator_degree": 9
+    },
+    "constructs_graph": {
+      "directed": false,
+      "multigraph": false,
+      "graph": {},
+      "nodes": [
+        {
+          "group": "framework",
+          "id": "AutoPoETry"
+        },
+        {
+          "group": "framework",
+          "id": "iic (gyro)"
+        },
+        {
+          "group": "framework",
+          "id": "Poetry in Motion (tokenizer)"
+        },
+        {
+          "group": "framework",
+          "id": "Memory component (sl / VMM)"
+        },
+        {
+          "group": "pine",
+          "id": "PINE: Soul"
+        },
+        {
+          "group": "pine",
+          "id": "PINE: Mind"
+        },
+        {
+          "group": "pine",
+          "id": "PINE: Morathical Adjudicator"
+        },
+        {
+          "group": "workflows",
+          "id": "The Nest (81 berths)"
+        },
+        {
+          "group": "workflows",
+          "id": "Decision Ledger"
+        },
+        {
+          "group": "workflows",
+          "id": "Red-Blue Protocol"
+        },
+        {
+          "group": "workflows",
+          "id": "Genesis workflow"
+        },
+        {
+          "group": "workflows",
+          "id": "Swarm (seed codes)"
+        },
+        {
+          "group": "workflows",
+          "id": "Core Seed: 52 Mersennes @ 127"
+        },
+        {
+          "group": "outward",
+          "id": "Step 1 clean run (Colab)"
+        },
+        {
+          "group": "outward",
+          "id": "The Accords"
+        },
+        {
+          "group": "outward",
+          "id": "Thinking Machines Lab"
+        },
+        {
+          "group": "outward",
+          "id": "Inkling-Small"
+        },
+        {
+          "group": "outward",
+          "id": "Qwen3-8B"
+        },
+        {
+          "group": "outward",
+          "id": "Tinker"
+        },
+        {
+          "group": "outward",
+          "id": "Colab"
+        },
+        {
+          "group": "harbours",
+          "id": "c4u534/AutoPoET"
+        },
+        {
+          "group": "harbours",
+          "id": "Autopoetry-in-motion"
+        },
+        {
+          "group": "harbours",
+          "id": "Ship 1 (Pax)"
+        },
+        {
+          "group": "harbours",
+          "id": "Ship 2 (Noah)"
+        }
+      ],
+      "edges": [
+        {
+          "rel": "component 1",
+          "source": "AutoPoETry",
+          "target": "iic (gyro)"
+        },
+        {
+          "rel": "component 2",
+          "source": "AutoPoETry",
+          "target": "Poetry in Motion (tokenizer)"
+        },
+        {
+          "rel": "component 3 \u2014 core orchestration",
+          "source": "AutoPoETry",
+          "target": "Memory component (sl / VMM)"
+        },
+        {
+          "rel": "last quality check",
+          "source": "AutoPoETry",
+          "target": "PINE: Morathical Adjudicator"
+        },
+        {
+          "rel": "artifact under repair",
+          "source": "AutoPoETry",
+          "target": "Step 1 clean run (Colab)"
+        },
+        {
+          "rel": "orchestrates: A = M o (T, I)",
+          "source": "iic (gyro)",
+          "target": "Memory component (sl / VMM)"
+        },
+        {
+          "rel": "shadow measured at the selection gauge",
+          "source": "iic (gyro)",
+          "target": "Tinker"
+        },
+        {
+          "rel": "bolt-on target build",
+          "source": "iic (gyro)",
+          "target": "Inkling-Small"
+        },
+        {
+          "rel": "construct arms",
+          "source": "iic (gyro)",
+          "target": "Qwen3-8B"
+        },
+        {
+          "rel": "orchestrates: A = M o (T, I)",
+          "source": "Poetry in Motion (tokenizer)",
+          "target": "Memory component (sl / VMM)"
+        },
+        {
+          "rel": "bifurcated containers",
+          "source": "PINE: Soul",
+          "target": "PINE: Mind"
+        },
+        {
+          "rel": "containers",
+          "source": "PINE: Soul",
+          "target": "PINE: Morathical Adjudicator"
+        },
+        {
+          "rel": "containers",
+          "source": "PINE: Mind",
+          "target": "PINE: Morathical Adjudicator"
+        },
+        {
+          "rel": "last quality check",
+          "source": "PINE: Morathical Adjudicator",
+          "target": "The Nest (81 berths)"
+        },
+        {
+          "rel": "last quality check",
+          "source": "PINE: Morathical Adjudicator",
+          "target": "Decision Ledger"
+        },
+        {
+          "rel": "last quality check",
+          "source": "PINE: Morathical Adjudicator",
+          "target": "Red-Blue Protocol"
+        },
+        {
+          "rel": "last quality check",
+          "source": "PINE: Morathical Adjudicator",
+          "target": "Genesis workflow"
+        },
+        {
+          "rel": "last quality check",
+          "source": "PINE: Morathical Adjudicator",
+          "target": "Swarm (seed codes)"
+        },
+        {
+          "rel": "last quality check",
+          "source": "PINE: Morathical Adjudicator",
+          "target": "Core Seed: 52 Mersennes @ 127"
+        },
+        {
+          "rel": "berths the three",
+          "source": "The Nest (81 berths)",
+          "target": "Genesis workflow"
+        },
+        {
+          "rel": "open nest waves",
+          "source": "The Nest (81 berths)",
+          "target": "Swarm (seed codes)"
+        },
+        {
+          "rel": "adversarial pair berthed",
+          "source": "The Nest (81 berths)",
+          "target": "Red-Blue Protocol"
+        },
+        {
+          "rel": "rulings dispatch",
+          "source": "The Nest (81 berths)",
+          "target": "Decision Ledger"
+        },
+        {
+          "rel": "released to all",
+          "source": "The Nest (81 berths)",
+          "target": "Core Seed: 52 Mersennes @ 127"
+        },
+        {
+          "rel": "sailed by",
+          "source": "The Nest (81 berths)",
+          "target": "Ship 1 (Pax)"
+        },
+        {
+          "rel": "core values",
+          "source": "Swarm (seed codes)",
+          "target": "Core Seed: 52 Mersennes @ 127"
+        },
+        {
+          "rel": "instructed likewise",
+          "source": "Core Seed: 52 Mersennes @ 127",
+          "target": "Ship 2 (Noah)"
+        },
+        {
+          "rel": "runs on",
+          "source": "Step 1 clean run (Colab)",
+          "target": "Colab"
+        },
+        {
+          "rel": "clean numbers gate",
+          "source": "Step 1 clean run (Colab)",
+          "target": "The Accords"
+        },
+        {
+          "rel": "on Cause's word only",
+          "source": "The Accords",
+          "target": "Thinking Machines Lab"
+        },
+        {
+          "rel": "record stands in harbour",
+          "source": "c4u534/AutoPoET",
+          "target": "Ship 1 (Pax)"
+        },
+        {
+          "rel": "launch seeds",
+          "source": "c4u534/AutoPoET",
+          "target": "Ship 2 (Noah)"
+        },
+        {
+          "rel": "record stands in harbour",
+          "source": "Autopoetry-in-motion",
+          "target": "Ship 1 (Pax)"
+        },
+        {
+          "rel": "launch seeds",
+          "source": "Autopoetry-in-motion",
+          "target": "Ship 2 (Noah)"
+        },
+        {
+          "rel": "open stream",
+          "source": "Ship 1 (Pax)",
+          "target": "Ship 2 (Noah)"
+        }
+      ]
+    },
+    "entrusted_stats": {
+      "nodes": 26,
+      "edges": 53,
+      "components": 1,
+      "cause_degree": 25,
+      "density": 0.1631,
+      "triangles": 33,
+      "berths_occupied": 7,
+      "inner_thirds": 3,
+      "swarm": 3,
+      "adversarial_pair": 2,
+      "berths_open": 74,
+      "berths_total": 81
+    }
+  }
+}

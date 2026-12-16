@@ -1,0 +1,52 @@
+{
+  "generated_at_utc": "2026-12-16T00:26:10.635905+00:00",
+  "transport": "antigravity_airgap_tools+gemini_4_hydrogen_bearer",
+  "sdk_auth_note": "GEMINI_API_KEY is proxy-swapped as Bearer; used OpenAI-compatible Gemini 4 endpoint for live verdict",
+  "sdk_trigger_error": "AntigravityConnectionError",
+  "structured_output": {
+    "verdict": "PASS",
+    "fpu_opcode_hits": 0,
+    "checks_passed": 7861,
+    "checks_total": 7861,
+    "summary": "All Concordia Air-Gap deterministic verifier gates passed: alphaevolve_c_gate reached PASS_ALL_GATES with 7861/7861 checks passed, 0 FPU opcode hits, and 0 softfloat symbol hits; rust_and_ffi_gates confirmed EXACT_ZERO_FLOAT across 33 files with cargo_test_exit=0 and 64/64 batch slots valid; libconcordia_rs.so exports verified.",
+    "recommended_actions": [
+      "Promote libconcordia_rs.so (sha256: 4bf215bd6904c2f20479346e7baa45398a54f9c74525073a9379ff188d0fc553) to air-gap deployment staging.",
+      "Archive evidence receipt ev_86db525330f7b6508cbe4f274b4d0c89fa67e74ebc689772a4ccd511693e6a8b alongside ELF sha256 91804079e45dcaf3c2eae06841048c4b910c5664fc8284ccf8b318a9ce1e3836 for audit traceability."
+    ]
+  },
+  "airgap_receipts": {
+    "alphaevolve_c_gate": {
+      "stage_reached": "PASS_ALL_GATES",
+      "fpu_opcode_hits": 0,
+      "softfloat_symbol_hits": 0,
+      "passed_checks": 7861,
+      "total_checks": 7861,
+      "combined_score": 0.843865,
+      "elf_sha256": "91804079e45dcaf3c2eae06841048c4b910c5664fc8284ccf8b318a9ce1e3836"
+    },
+    "rust_and_ffi_gates": {
+      "manifest_status": "EXACT_ZERO_FLOAT",
+      "file_count": 33,
+      "slot_m61_hash": 817799572208484660,
+      "slot_tau_verdict": 2,
+      "batch_ok_count": 64,
+      "batch_unique_slots": 64,
+      "cargo_test_exit": 0
+    },
+    "rea_native_exports": {
+      "evidence_id": "ev_86db525330f7b6508cbe4f274b4d0c89fa67e74ebc689772a4ccd511693e6a8b",
+      "artifact": {
+        "path": "/home/antigravity/c4u534/AutoPoET/native/Antigravity_Concordia_Resources/rust_core/target/release/libconcordia_rs.so",
+        "sha256": "4bf215bd6904c2f20479346e7baa45398a54f9c74525073a9379ff188d0fc553",
+        "bytes": 496384
+      },
+      "exports": [
+        "concordia_atomic_reconvene",
+        "concordia_process_batch_mt",
+        "concordia_process_slot",
+        "concordia_reset_pool"
+      ]
+    }
+  },
+  "hook_audit_count": 0
+}
