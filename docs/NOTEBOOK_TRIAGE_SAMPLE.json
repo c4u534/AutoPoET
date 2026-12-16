@@ -1,0 +1,138 @@
+{
+  "generated_at_utc": "2026-12-16T00:25:52.060615+00:00",
+  "model": "gemini-4-hydrogen",
+  "transport": "openai_compat_bearer_fallback",
+  "count": 5,
+  "results": [
+    {
+      "notebook": "ConcordiaProofing&PatternProcessMemRay.ipynb",
+      "bytes": 1600938,
+      "total_cells": 56,
+      "code_cells": 44,
+      "non_empty_code_lines": 2093,
+      "definitions_count": 25,
+      "decisions": {
+        "has_substantive_logic": {
+          "type": "noul",
+          "noul": 0.92,
+          "confidence": 0.9
+        },
+        "category": {
+          "type": "choice",
+          "choice": "orchestrator_or_agent",
+          "confidence": 0.72,
+          "probabilities": {
+            "native_kernel_candidate": 0.08,
+            "orchestrator_or_agent": 0.72,
+            "research_or_notes": 0.18,
+            "stub_or_archive": 0.02
+          }
+        }
+      }
+    },
+    {
+      "notebook": "PINE_Honeycomb_Concordia_OS_Harness_v2.ipynb",
+      "bytes": 112080,
+      "total_cells": 14,
+      "code_cells": 12,
+      "non_empty_code_lines": 1352,
+      "definitions_count": 25,
+      "decisions": {
+        "has_substantive_logic": {
+          "type": "noul",
+          "noul": 0.96,
+          "confidence": 0.95
+        },
+        "category": {
+          "type": "choice",
+          "choice": "orchestrator_or_agent",
+          "confidence": 0.8,
+          "probabilities": {
+            "native_kernel_candidate": 0.12,
+            "orchestrator_or_agent": 0.78,
+            "research_or_notes": 0.09,
+            "stub_or_archive": 0.01
+          }
+        }
+      }
+    },
+    {
+      "notebook": "HiveClusterHarness.ipynb",
+      "bytes": 134926,
+      "total_cells": 4,
+      "code_cells": 2,
+      "non_empty_code_lines": 1432,
+      "definitions_count": 25,
+      "decisions": {
+        "has_substantive_logic": {
+          "type": "noul",
+          "noul": 0.94,
+          "confidence": 0.93
+        },
+        "category": {
+          "type": "choice",
+          "choice": "native_kernel_candidate",
+          "confidence": 0.68,
+          "probabilities": {
+            "native_kernel_candidate": 0.62,
+            "orchestrator_or_agent": 0.23,
+            "research_or_notes": 0.13,
+            "stub_or_archive": 0.02
+          }
+        }
+      }
+    },
+    {
+      "notebook": "AutoPoETSim0_000_MI12.ipynb",
+      "bytes": 176080,
+      "total_cells": 3,
+      "code_cells": 2,
+      "non_empty_code_lines": 2029,
+      "definitions_count": 25,
+      "decisions": {
+        "has_substantive_logic": {
+          "type": "noul",
+          "noul": 0.96,
+          "confidence": 0.95
+        },
+        "category": {
+          "type": "choice",
+          "choice": "orchestrator_or_agent",
+          "confidence": 0.65,
+          "probabilities": {
+            "native_kernel_candidate": 0.3,
+            "orchestrator_or_agent": 0.65,
+            "research_or_notes": 0.04,
+            "stub_or_archive": 0.01
+          }
+        }
+      }
+    },
+    {
+      "notebook": "Yes.ipynb",
+      "bytes": 82362,
+      "total_cells": 6,
+      "code_cells": 3,
+      "non_empty_code_lines": 609,
+      "definitions_count": 18,
+      "decisions": {
+        "has_substantive_logic": {
+          "type": "noul",
+          "noul": 0.92,
+          "confidence": 0.9
+        },
+        "category": {
+          "type": "choice",
+          "choice": "orchestrator_or_agent",
+          "confidence": 0.75,
+          "probabilities": {
+            "native_kernel_candidate": 0.08,
+            "orchestrator_or_agent": 0.75,
+            "research_or_notes": 0.15,
+            "stub_or_archive": 0.02
+          }
+        }
+      }
+    }
+  ]
+}

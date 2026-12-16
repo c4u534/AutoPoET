@@ -1,0 +1,14 @@
+[package]
+name = "concordia_rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "concordia_rs"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[build-dependencies]
+cc = "1.0"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"

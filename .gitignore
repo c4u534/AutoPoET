@@ -1,0 +1,19 @@
+# Compiled Concordia native, WASM, Cython, and Java build artifacts
+native/Antigravity_Concordia_Resources/rust_core/target/
+native/Antigravity_Concordia_Resources/cython_ext/build/
+native/Antigravity_Concordia_Resources/cython_ext/concordia_cy.c
+*.elf
+*.so
+*.a
+*.class
+*.o
+*.wasm
+
+# Python & test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+eval.json
+fuzz_det
+docs/rea_evidence/raw/
+

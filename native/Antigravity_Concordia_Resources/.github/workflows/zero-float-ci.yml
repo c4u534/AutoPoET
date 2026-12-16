@@ -1,0 +1,70 @@
+name: zero-float-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gates:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-24.04
+            verify: scripts/verify_no_fpu_x86.sh
+            cflags: -O2 -std=c11 -mno-80387 -mno-mmx -mno-sse -mno-sse2 -mgeneral-regs-only -Wall -Werror -fno-builtin
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+            verify: scripts/verify_no_fpu_arm64.sh
+            cflags: -O2 -std=c11 -mgeneral-regs-only -Wall -Werror -fno-builtin
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gcc clang llvm binutils
+          echo "$(dirname "$(ls /usr/lib/llvm-*/bin/llvm-objdump | sort -V | tail -1)")" >> "$GITHUB_PATH"
+      - name: Build C11 ELF (${{ matrix.arch }})
+        run: gcc ${{ matrix.cflags }} c_core/concordia_core.c c_core/verify_main.c -o concordia_zero_float.elf
+      - name: Zero-FPU opcode gate (${{ matrix.arch }})
+        run: bash ${{ matrix.verify }} ./concordia_zero_float.elf
+      - name: Run ELF self-check
+        run: ./concordia_zero_float.elf
+      - name: AlphaEvolve evaluator gates
+        run: python3 scripts/alphaevolve_zero_float_evaluator.py c_core/concordia_core.c --arch ${{ matrix.arch }} --json | tee eval.json
+      - name: Require PASS_ALL_GATES
+        run: python3 -c "import json;d=json.load(open('eval.json'));assert d['stage_reached']=='PASS_ALL_GATES' and d['fpu_opcode_hits']==0 and d['softfloat_symbol_hits']==0, d"
+
+  fuzz-and-rust:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - name: Fuzz SECDED + lattice (ASan/UBSan)
+        run: |
+          gcc -O1 -g -I. -fsanitize=address,undefined -fno-sanitize-recover=all \
+            c_core/concordia_core.c c_core/fuzz_secded_lattice.c -o fuzz_det
+          ./fuzz_det 300000
+      - name: Rust tests (warnings are errors)
+        working-directory: rust_core
+        run: RUSTFLAGS="-D warnings" cargo test
+      - name: wasm32 build
+        working-directory: rust_core
+        run: RUSTFLAGS="-D warnings" cargo build --release --target wasm32-unknown-unknown
+
+  java-ffm:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - run: cd rust_core && cargo build --release
+      - run: javac --release 25 java_kernel/ConcordiaOuterKernel.java
+      - run: java --enable-native-access=ALL-UNNAMED -cp java_kernel ConcordiaOuterKernel rust_core/target/release/libconcordia_rs.so

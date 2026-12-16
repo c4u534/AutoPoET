@@ -6,9 +6,7 @@ def test_syntax_of_extracted_files():
     core_dir = "backend/core"
     python_files = glob.glob(os.path.join(core_dir, "*.py"))
 
-    if not python_files:
-        print("No Python files found to test.")
-        exit(1)
+    assert python_files, "No Python files found to test."
 
     failures = 0
 
@@ -17,7 +15,7 @@ def test_syntax_of_extracted_files():
             with open(filepath, 'r', encoding='utf-8') as f:
                 source = f.read()
             compile(source, filepath, 'exec')
-        except SyntaxError as e:
+        except SyntaxError:
             print(f"Syntax error in {filepath}:")
             traceback.print_exc()
             failures += 1
@@ -25,12 +23,14 @@ def test_syntax_of_extracted_files():
             print(f"Other error reading {filepath}: {e}")
             failures += 1
 
-    if failures == 0:
-        print("All extracted files have valid syntax!")
-        exit(0)
-    else:
-        print(f"Failed with {failures} syntax errors.")
-        exit(1)
+    assert failures == 0, f"Failed with {failures} syntax errors."
+    print("All extracted files have valid syntax!")
+
 
 if __name__ == "__main__":
-    test_syntax_of_extracted_files()
+    try:
+        test_syntax_of_extracted_files()
+    except AssertionError as exc:
+        print(exc)
+        raise SystemExit(1)
+    raise SystemExit(0)
